@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a customer portal account">
+  <title>Create account | Rahul Pandey Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/register.js" defer></script>
+</head>
+<body>
+  <main class="auth-shell register-shell">
+    <section class="brand-panel" aria-label="Welcome">
+      <a class="brand" href="index.html" aria-label="Rahul Pandey home">
+        <span class="brand-mark">RP</span>
+        <span>Rahul Pandey<span class="brand-sub">CUSTOMER PORTAL</span></span>
+      </a>
+      <div class="brand-content">
+        <span class="overline"><span class="status-dot"></span> A BETTER WAY TO CONNECT</span>
+        <h1>Start your<br><em>next chapter.</em></h1>
+        <p>Create your portal profile to keep your details and customer activity in one convenient place.</p>
+      </div>
+      <div class="brand-bottom">
+        <div class="trust-mark">✦</div>
+        <p>A thoughtful experience, from the very first step.</p>
+      </div>
+      <div class="decor decor-one"></div><div class="decor decor-two"></div>
+    </section>
+
+    <section class="form-panel register-panel">
+      <div class="form-topline"><span>GET STARTED</span><a href="index.html">Back to sign in <span aria-hidden="true">↗</span></a></div>
+      <div class="form-card register-card">
+        <div class="form-heading">
+          <div class="heading-icon" aria-hidden="true">✳</div>
+          <p class="eyebrow">CREATE YOUR PROFILE</p>
+          <h2>Create an account</h2>
+          <p class="form-description">A few details and you’ll be ready to go.</p>
+        </div>
+
+        <form id="registerForm" novalidate>
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <div class="input-wrap"><span class="input-icon" aria-hidden="true">♙</span><input id="fullName" name="fullName" type="text" placeholder="Your full name" autocomplete="name" required></div>
+            <small class="field-error" id="nameError" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <div class="input-wrap"><span class="input-icon" aria-hidden="true">✉</span><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+            <small class="field-error" id="emailError" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="password">Create password</label>
+            <div class="input-wrap"><span class="input-icon" aria-hidden="true">⌑</span><input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required><button class="password-toggle" type="button" data-toggle="password" aria-label="Show password">Show</button></div>
+            <small class="field-hint">Use at least 8 characters, including a letter and a number.</small>
+            <small class="field-error" id="passwordError" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label>
+            <div class="input-wrap"><span class="input-icon" aria-hidden="true">⌑</span><input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" required></div>
+            <small class="field-error" id="confirmError" aria-live="polite"></small>
+          </div>
+
+          <label class="check-row terms-row"><input type="checkbox" id="terms"><span class="custom-check"></span><span>I agree to the <a href="#" class="inline-link" id="termsLink">Terms and Conditions</a>.</span></label>
+          <small class="field-error terms-error" id="termsError" aria-live="polite"></small>
+
+          <button class="submit-btn" type="submit"><span>Create account</span><span aria-hidden="true">→</span></button>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+        <div class="form-divider"><span>YOUR DETAILS STAY PRIVATE</span></div>
+        <p class="switch-copy">Already have an account? <a href="index.html">Sign in</a></p>
+      </div>
+      <footer class="form-footer"><span>© 2026 Rahul Pandey</span><span><i></i> Secure form preview</span></footer>
+    </section>
+  </main>
+</body>
+</html>

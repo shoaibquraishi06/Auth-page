@@ -1,0 +1,131 @@
+@media (max-width: 900px) {
+  body {
+    padding: 18px;
+  }
+
+  .auth-shell {
+    grid-template-columns: .78fr 1.22fr;
+    min-height: 650px;
+  }
+
+  .brand-panel {
+    padding: 30px 28px;
+  }
+
+  .form-panel {
+    padding: 28px 32px 22px;
+  }
+
+  .brand-content h1 {
+    font-size: clamp(42px, 6vw, 56px);
+  }
+}
+
+@media (max-width: 680px) {
+  body {
+    display: block;
+    padding: 0;
+    background: #fff;
+  }
+
+  .auth-shell {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .brand-panel {
+    min-height: 230px;
+    padding: 23px 24px;
+  }
+
+  .brand-content {
+    margin: 26px 0 18px;
+  }
+
+  .brand-content h1 {
+    margin: 14px 0 8px;
+    font-size: 39px;
+    line-height: 1.05;
+    letter-spacing: -2px;
+  }
+
+  .brand-content p {
+    max-width: 420px;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.55;
+  }
+
+  .overline {
+    font-size: 8px;
+  }
+
+  .brand-bottom {
+    display: none;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+  }
+
+  .form-panel {
+    flex: 1;
+    padding: 22px 24px 20px;
+  }
+
+  .form-card {
+    width: 100%;
+    max-width: 440px;
+    margin: 32px auto;
+  }
+
+  .form-topline {
+    font-size: 9px;
+  }
+
+  .form-heading h2 {
+    font-size: 26px;
+  }
+
+  .form-footer {
+    padding-top: 10px;
+  }
+
+  .register-panel {
+    padding-top: 20px;
+  }
+
+  .register-card {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-panel {
+    min-height: 215px;
+    padding: 19px 18px;
+  }
+
+  .form-panel {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .form-topline a {
+    font-size: 10px;
+  }
+
+  .form-heading h2 {
+    font-size: 24px;
+  }
+
+  .input-wrap {
+    padding: 0 11px;
+  }
+}
